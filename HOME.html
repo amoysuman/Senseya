@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senseya</title>
+        <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+        <!-- CSS -->
+    <link rel="stylesheet" href="DESIGN.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="#home">
+                <img src="IMAGES/LOGO-BUTTERFLY.png" alt="Senseya Logo">
+            </a>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+  <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="welcome-text">
+            <h1>Welcome <!-- to <span>Senseya</span>--></h1>
+            <!-- <p>Hey there! I'm <strong>Senseya</strong> — a gamer, coder, and dreamer who loves creating and exploring new ideas.</p> -->
+            <!-- <a href="#about" class="btn">Get to Know Me</a> -->
+        </div>
+    </section>
+
+  <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <!-- <p>I'm a Computer Science student who enjoys playing Valorant (main Clove 💜), designing websites, and learning new technologies.  
+        This website is my personal space to express creativity, growth, and my passion for tech.</p> -->
+    </section>
+
+  <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <p>Let’s connect! You can reach me through:</p>
+            <ul>
+                <li>Email: <a href="mailto:youremail@gmail.com">youremail@gmail.com</a></li>
+                <li>Discord: senseya#0001</li>
+            </ul>
+    </section>
+
+    <footer>
+        <p>© 2025 Senseya. All rights reserved.</p>
+    </footer>
+
+  <!-- Smooth Scroll -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
